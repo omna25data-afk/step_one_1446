@@ -1,0 +1,87 @@
+# Laravel
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Laravel specific files
+/app/Http/Controllers/Controller.php
+/app/Models/User.php
+/database/factories/UserFactory.php
+/database/migrations/0001_01_01_000000_create_users_table.php
+/database/migrations/0001_01_01_000001_create_cache_table.php
+/database/migrations/0001_01_01_000002_create_jobs_table.php
+/database/seeders/DatabaseSeeder.php
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+/storage/logs/*.log
+
+# Cache
+/bootstrap/cache/*.php
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+
+# Config cache
+/config/app.php
+
+# Compiled assets
+/public/build/
+/public/css/app.css
+/public/js/app.js
+/public/js/app.js.map
+/public/css/app.css.map
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Test files
+check_*.php
+reset_*.php
+
+# Original data files
+/notaries بيانات الأمناء الشرعيين/*.csv
+/notaries بيانات الأمناء الشرعيين/*.xlsx
+/notaries بيانات الأمناء الشرعيين/*.html
+/notaries بيانات الأمناء الشرعيين/resources/
+
+# Composer
+composer.phar
+/vendor/
+
+# NPM
+/node_modules/
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
